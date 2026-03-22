@@ -1,0 +1,4 @@
+rootProject.name = 'indexer_lib'
+include 'lib'
+include 'app'
+
